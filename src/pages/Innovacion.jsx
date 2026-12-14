@@ -9,6 +9,50 @@ const Innovacion = () => {
 
       <div className="glass-card mb-6 flex-col gap-6">
         <div className="flex justify-between items-center mb-2">
+          <h3 className="font-semibold text-xl">Formación sobre contexto en Inteligencia Artificial</h3>
+          <div className="pill-tag" style={{ background: 'rgba(74, 222, 128, 0.12)', color: '#8ee6b0', borderColor: 'rgba(74, 222, 128, 0.3)' }}>
+            <span>Formación realizada</span>
+          </div>
+        </div>
+
+        <div className="p-6 rounded-3xl" style={{ background: 'rgba(255, 255, 255, 0.02)', border: '1px solid var(--glass-border)' }}>
+          <div className="flex-col" style={{ maxWidth: '76ch' }}>
+            <div className="flex items-center gap-2 mb-2 text-sm font-semibold" style={{ color: '#8ee6b0' }}>
+              <Bot size={20} />
+              <span>Arquitectura de contexto · Sesión 1</span>
+            </div>
+
+            <h4 className="font-serif font-bold text-2xl text-white mb-2">Dónde vive cada dato en el uso de IA</h4>
+
+            <div className="flex items-center gap-2 text-sm text-muted mb-4">
+              <Calendar size={16} />
+              <span>Realizada el viernes 11 de diciembre de 2026</span>
+            </div>
+
+            <p className="text-sm text-muted mb-4 leading-relaxed">
+              Formación sobre el contexto en el uso de la inteligencia artificial, enfocada en organizar la información según su permanencia, propósito y nivel de control dentro del flujo de trabajo.
+            </p>
+
+            <div className="flex-col gap-2">
+              <div className="flex items-center gap-2 text-sm text-white">
+                <CheckCircle2 size={16} style={{ color: '#8ee6b0' }} />
+                <span>Diferenciación entre el contexto temporal de una conversación y las instrucciones estables versionadas.</span>
+              </div>
+              <div className="flex items-center gap-2 text-sm text-white mt-1">
+                <CheckCircle2 size={16} style={{ color: '#8ee6b0' }} />
+                <span>Uso de documentación y RAG para políticas, requisitos, fuente, versión y permisos.</span>
+              </div>
+              <div className="flex items-center gap-2 text-sm text-white mt-1">
+                <CheckCircle2 size={16} style={{ color: '#8ee6b0' }} />
+                <span>Revisión del rol de herramientas y sistemas de registro para consultar información y mantener la autoridad transaccional.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div className="glass-card mb-6 flex-col gap-6">
+        <div className="flex justify-between items-center mb-2">
           <h3 className="font-semibold text-xl">Formación funcional con Inteligencia Artificial</h3>
           <div className="pill-tag" style={{ background: 'rgba(0, 188, 212, 0.12)', color: '#79dce8', borderColor: 'rgba(0, 188, 212, 0.3)' }}>
             <span>En curso</span>
