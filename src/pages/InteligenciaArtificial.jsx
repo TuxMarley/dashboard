@@ -465,7 +465,7 @@ const InteligenciaArtificial = () => {
           </div>
         </div>
 
-        {/* Upcoming IA Session */}
+        {/* IA Session realizada sobre consumo eficiente de tokens */}
         <div className="p-6 rounded-3xl mt-4" style={{ background: 'rgba(255, 255, 255, 0.02)', border: '1px solid var(--glass-border)' }}>
           <div className="flex-col gap-6">
             <div className="flex-col">
@@ -478,15 +478,26 @@ const InteligenciaArtificial = () => {
 
               <div className="flex items-center gap-2 text-sm text-muted mb-4">
                 <Calendar size={16} />
-                <span>Miércoles 9 de diciembre de 2026 · 16:00 a 17:00 · Teams</span>
+                <span>Realizada el miércoles 9 de diciembre de 2026 · 16:00 a 17:00 · Teams</span>
               </div>
 
               <p className="text-sm text-muted mb-4 leading-relaxed">
-                Próxima participación en IA Sessions, enfocada en comprender el consumo de inteligencia artificial detrás de cada interacción y usar los recursos de forma más eficiente. La conversación abordará tokens de entrada, salida y caché, elección de modelos y revisión de costos para optimizar el trabajo sin aumentar el presupuesto.
+                Participación en la IA Session dedicada al consumo de tokens tras el uso de inteligencia artificial. Se entregaron tips y detalles técnicos para disminuir el consumo manteniendo la calidad del trabajo con IA.
               </p>
 
-              <div className="pill-tag" style={{ background: 'rgba(91, 196, 255, 0.1)', color: 'var(--brand-blue-light)', borderColor: 'rgba(91, 196, 255, 0.28)' }}>
-                <span>Programada</span>
+              <div className="flex-col gap-2 mb-4">
+                <div className="flex items-center gap-2 text-sm text-white">
+                  <CheckCircle2 size={16} className="text-cyan" />
+                  <span>Revisión de tokens de entrada, salida y caché para identificar oportunidades de eficiencia.</span>
+                </div>
+                <div className="flex items-center gap-2 text-sm text-white mt-1">
+                  <CheckCircle2 size={16} className="text-cyan" />
+                  <span>Recomendaciones técnicas sobre elección de modelos y uso eficiente de los recursos.</span>
+                </div>
+              </div>
+
+              <div className="pill-tag" style={{ background: 'rgba(84, 217, 154, 0.1)', color: '#8ee6b0', borderColor: 'rgba(84, 217, 154, 0.3)' }}>
+                <span>Realizada</span>
               </div>
             </div>
 
@@ -499,7 +510,7 @@ const InteligenciaArtificial = () => {
                   style={{ display: 'block' }}
                 />
               </div>
-              <figcaption className="text-xs text-muted text-center mt-2 font-serif italic">Afiche de la sesión programada para el 9 de diciembre sobre consumo de IA y uso eficiente de recursos.</figcaption>
+              <figcaption className="text-xs text-muted text-center mt-2 font-serif italic">Afiche de la IA Session realizada el 9 de diciembre sobre consumo de IA y uso eficiente de recursos.</figcaption>
             </figure>
           </div>
         </div>
